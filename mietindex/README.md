@@ -7,6 +7,7 @@ Quartalszahlen zu ausgeschriebenen Wohnungen von Genossenschaften, Stiftungen un
 |---|---|---|
 | [`stadt-zuerich.csv`](stadt-zuerich.csv) | Stadt Zürich | [https://www.genossenschaftsscout.ch/mietindex/stadt-zuerich](https://www.genossenschaftsscout.ch/mietindex/stadt-zuerich) |
 | [`winterthur.csv`](winterthur.csv) | Winterthur | [https://www.genossenschaftsscout.ch/mietindex/winterthur](https://www.genossenschaftsscout.ch/mietindex/winterthur) |
+| [`kanton-zuerich.csv`](kanton-zuerich.csv) | Kanton Zürich | [https://www.genossenschaftsscout.ch/mietindex/kanton-zuerich](https://www.genossenschaftsscout.ch/mietindex/kanton-zuerich) |
 
 ## Spalten
 
